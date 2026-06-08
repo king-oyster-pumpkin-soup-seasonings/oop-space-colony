@@ -1,0 +1,13 @@
+bin/
+out/
+*.class
+
+.classpath
+.project
+.settings/
+
+.vscode/
+
+*.log
+*.tmp
+*.swp
